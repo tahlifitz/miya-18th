@@ -86,6 +86,7 @@
   .title .eighteen { font-size: clamp(150px, 45vw, 205px); line-height: .8; margin-top: clamp(22px, 7vw, 32px); }
   .title .th { font-size: clamp(45px, 13.5vw, 62px); vertical-align: .95em; margin-left: .06em; }
   .title .bday { margin-top: -4px; }
+  .title .what { margin-top: 6px; }
   .place { color: inherit; text-decoration: none; display: grid; justify-items: center; gap: 2px; }
   .place .go { display: inline-flex; align-items: center; gap: 7px; margin-top: 6px; padding-bottom: 3px; font-weight: 600; border-bottom: 2px solid var(--leaf); }
   .place .go svg { width: 13px; height: 17px; flex: none; }
@@ -99,7 +100,7 @@
     border: 5px solid var(--paper); outline: 1.5px solid rgb(138 44 53 / .55);
     box-shadow: 0 8px 18px -8px rgb(90 60 30 / .5);
   }
-  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 22%; display: block; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; transform: scale(1.45); transform-origin: 55% 30%; }
   .facts { display: grid; gap: 16px; }
   .note { max-width: 34ch; font-size: 18px; }
   .links { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
@@ -123,6 +124,9 @@
   }
   .polaroid { background: #fffaf2; padding: 8px 8px 6px; box-shadow: 0 8px 18px -8px rgb(90 60 30 / .55); transform: rotate(-3deg); width: min(190px, 60%); margin: 4px 0; }
   .polaroid img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+  .polaroid.plain { padding-bottom: 24px; }
+  .polaroid.right { transform: rotate(2.5deg); }
+  .polaroid.tall img { aspect-ratio: 4 / 5; }
   .polaroid figcaption { font-family: var(--script); font-size: 21px; line-height: 1.1; padding-top: 6px; white-space: nowrap; }
   .aside { font-size: 16px; max-width: 34ch; }
 
@@ -170,17 +174,18 @@
       <!-- Details -->
       <section class="panel" id="panel-details" aria-labelledby="h-details">
         <p class="caps">You're invited<br>to celebrate</p>
-        <h1 class="script title" id="h-details"><span class="whose">Miya's</span><span class="eighteen">18<span class="th">th</span></span><span class="caps big bday">birthday long lunch</span></h1>
+        <h1 class="script title" id="h-details"><span class="whose">Miya's</span><span class="eighteen">18<span class="th">th</span></span><span class="caps big bday">birthday</span><span class="caps what">Canapés, cocktails and dinner</span></h1>
         <svg class="bow" viewBox="0 0 92 34" aria-hidden="true"><path d="M46 17 C34 2 12 2 10 13 C8 24 32 24 46 17 C60 24 84 24 82 13 C80 2 58 2 46 17 M46 17 C40 22 34 28 28 32 M46 17 C52 22 58 28 64 32" fill="none" stroke="#8a2c35" stroke-width="1.6" stroke-linecap="round"/></svg>
-        <div class="photo"><img src="photos/now-courtyard.jpg" alt="Miya in the courtyard at home"></div>
+        <div class="photo"><img src="photos/miya-navy-dress.jpg" alt="Miya in a navy dress in the courtyard at home"></div>
         <div class="facts">
-          <div><p class="caps big">Saturday 23 January</p><p class="caps">12pm</p></div>
+          <div><p class="caps big">Saturday 23 January</p><p class="caps">5pm</p></div>
           <a class="place" href="https://www.google.com/maps/dir/?api=1&amp;destination=76+New+Canterbury+Road%2C+Petersham+NSW+2049" target="_blank" rel="noopener">
             <span class="caps big">76 New Canterbury Road</span><span class="caps">Petersham</span>
             <span class="caps go"><svg viewBox="0 0 13 17" aria-hidden="true"><path d="M6.5 16.5C2.5 11 .5 8.6.5 6.2a6 6 0 0 1 12 0c0 2.400-2 4.800-6 10.300Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="6.500" cy="6.200" r="2" fill="currentColor"/></svg>Get directions</span>
           </a>
         </div>
-        <p class="note">Please join us for a long lunch at our place to celebrate Miya with the women she loves most.</p>
+        <p class="note">Please join us for canapés, cocktails and dinner at our place to celebrate Miya with the women she loves most.</p>
+        <figure class="polaroid plain right"><img src="photos/miya-and-tahli.jpg" alt="Tahli and Miya smiling together"></figure>
         <div class="bring">
           <p class="caps">One thing to bring</p>
           <p class="what">A letter to Miya</p>
@@ -203,7 +208,7 @@
           <li>what it means to be a strong woman</li>
           <li>why you love her</li>
         </ul>
-        <figure class="polaroid"><img src="photos/kid-flex.jpg" alt="Young Miya flexing her arm and grinning"><figcaption>strong since day one</figcaption></figure>
+        <figure class="polaroid plain"><img src="photos/miya-tutu.jpg" alt="Miya as a little girl in a tutu in the garden, pulling a cheeky face" style="object-position: 30% 72%"></figure>
         <p class="aside">Can't be there? Post or drop your letter to us and we'll make sure she gets it.</p>
         <div class="links"><a class="btn" href="#rsvp">RSVP</a></div>
       </section>
@@ -212,6 +217,7 @@
       <section class="panel" id="panel-rsvp" aria-labelledby="h-rsvp" hidden>
         <h2 class="script heading" id="h-rsvp">Will you be there?</h2>
         <p class="caps">Please reply by Saturday 9 January</p>
+        <figure class="polaroid plain tall right"><img src="photos/miya-cake.jpg" alt="Miya taking a photo of a birthday cake with candles and sparklers" style="object-position: 50% 100%"></figure>
         <form id="rsvp-form" novalidate>
           <div class="field"><label for="rsvp-name">Your name</label><input id="rsvp-name" name="name" type="text" autocomplete="name" required></div>
           <fieldset>
